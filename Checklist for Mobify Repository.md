@@ -5,3 +5,6 @@
 
 * <b>style.css</b> updated last on 10/10/14
 - CSS applied to <b>login.tmpl, student_section.tmpl, student_profile.tmpl,</b> and <b>assignments.tmpl</b>
+
+* <b>instructor_home.tmpl</b> updated last on 10/1014
+- added jquery JS code to add "accordion" function to notifications.
