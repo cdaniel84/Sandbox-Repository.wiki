@@ -1,0 +1,1 @@
+As of August 1st, Mobify has gone live in WileyPLUS production environment. Labeled "2.0" as the POC portion is technically considers 1.0. All code updates after UER, Functional Testing, and Business Approvals have been uploaded and stored here in this Repository.
